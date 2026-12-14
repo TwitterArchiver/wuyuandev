@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-14T04:13:21",
+  "last_updated": "2026-12-14T04:17:00",
   "html": {
     "https://web.archive.org/web/20250502012253if_/https://twitter.com/wuyuandev/status/1918113936555343956": {
       "status": "done",
@@ -41391,18 +41391,18 @@
       "referenced_by": [
         "20250503230916_twitter_com_wuyuandev_status_1918805085364289558.json"
       ],
-      "last_updated": "2026-10-14T18:38:56",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20250503230916if_/https://pbs.twimg.com/profile_images/1917616878211719168/CfzwUW-N_normal.png (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fddeff17770>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:14:24",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20250503230916if_/https://pbs.twimg.com/profile_images/1917616878211719168/CfzwUW-N_normal.png (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/1669935582678745089/52FE6u3K_normal.png": {
       "status": "failed",
       "referenced_by": [
         "20250510114041_twitter_com_wuyuandev_status_1921168513235849228.json"
       ],
-      "last_updated": "2026-10-14T18:39:00",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20250510114041if_/https://pbs.twimg.com/profile_images/1669935582678745089/52FE6u3K_normal.png (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fddeff15a00>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 36
+      "last_updated": "2026-12-14T04:14:27",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20250510114041if_/https://pbs.twimg.com/profile_images/1669935582678745089/52FE6u3K_normal.png (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 38
     },
     "https://pbs.twimg.com/profile_images/1745990658014302208/ah3HZFQE_normal.jpg": {
       "status": "done",
@@ -41482,9 +41482,9 @@
       "referenced_by": [
         "20250602012058_twitter_com_wuyuandev_status_1929347474965324152.json"
       ],
-      "last_updated": "2026-10-14T18:39:02",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20250602012058if_/https://pbs.twimg.com/profile_images/1690270701083885570/VLBYk363_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fddeff17ef0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:14:29",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20250602012058if_/https://pbs.twimg.com/profile_images/1690270701083885570/VLBYk363_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/1861982096756989953/D7qHdwND_normal.jpg": {
       "status": "done",
@@ -41526,18 +41526,18 @@
       "referenced_by": [
         "20250602013127_twitter_com_wuyuandev_status_1929350115577274588.json"
       ],
-      "last_updated": "2026-10-14T18:39:05",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20250602013127if_/https://pbs.twimg.com/profile_images/1928547652540706816/lxKsTiFw_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fddf004f7d0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 36
+      "last_updated": "2026-12-14T04:14:31",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20250602013127if_/https://pbs.twimg.com/profile_images/1928547652540706816/lxKsTiFw_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 38
     },
     "https://pbs.twimg.com/profile_images/1884745863534198785/t0P4WW_w_normal.png": {
       "status": "failed",
       "referenced_by": [
         "20250602023807_twitter_com_wuyuandev_status_1929366890083762537.json"
       ],
-      "last_updated": "2026-10-14T18:39:08",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20250602023807if_/https://pbs.twimg.com/profile_images/1884745863534198785/t0P4WW_w_normal.png (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fddf00bddc0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:14:33",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20250602023807if_/https://pbs.twimg.com/profile_images/1884745863534198785/t0P4WW_w_normal.png (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/1897275176460726272/8CKc_Zcd_normal.jpg": {
       "status": "done",
@@ -41576,9 +41576,9 @@
       "referenced_by": [
         "20250716101124_twitter_com_wuyuandev_status_1945426030518587597.json"
       ],
-      "last_updated": "2026-10-14T18:39:11",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20250716101124if_/https://pbs.twimg.com/profile_images/1935555532678402048/oo9LGtj-_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fddf00be5a0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:14:35",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20250716101124if_/https://pbs.twimg.com/profile_images/1935555532678402048/oo9LGtj-_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/1628393369029181440/r23HDDJk_normal.jpg": {
       "status": "done",
@@ -41627,9 +41627,9 @@
       "referenced_by": [
         "20250729130325_twitter_com_wuyuandev_status_1950180361775792247.json"
       ],
-      "last_updated": "2026-10-14T18:39:14",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20250729130325if_/https://pbs.twimg.com/profile_images/1917927281659449344/-DenYzJq_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fddf00bdf70>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:14:37",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20250729130325if_/https://pbs.twimg.com/profile_images/1917927281659449344/-DenYzJq_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/1912284194836787200/9J_bvazo_normal.jpg": {
       "status": "done",
@@ -41652,9 +41652,9 @@
         "20250729130531_twitter_com_wuyuandev_status_1950180890971123916.json",
         "20250729130652_twitter_com_wuyuandev_status_1950181230286148006.json"
       ],
-      "last_updated": "2026-10-14T18:39:17",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20250729130652if_/https://pbs.twimg.com/profile_images/1950179487473123328/6ZvzB8D7_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fddf00be930>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:14:39",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20250729130652if_/https://pbs.twimg.com/profile_images/1950179487473123328/6ZvzB8D7_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/1644898947272671233/7959WGOK_normal.jpg": {
       "status": "done",
@@ -41807,18 +41807,18 @@
       "referenced_by": [
         "20251007002957_twitter_com_wuyuandev_status_1975357898294538537.json"
       ],
-      "last_updated": "2026-10-14T18:39:20",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20251007002957if_/https://pbs.twimg.com/profile_images/1959136185756131330/wd1371ne_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fddf00bdbb0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:14:41",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20251007002957if_/https://pbs.twimg.com/profile_images/1959136185756131330/wd1371ne_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/1492330393755860992/dZXHe2hR_normal.jpg": {
       "status": "failed",
       "referenced_by": [
         "20251031105948_twitter_com_wuyuandev_status_1984213711960289388.json"
       ],
-      "last_updated": "2026-10-14T18:39:23",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20251031105948if_/https://pbs.twimg.com/profile_images/1492330393755860992/dZXHe2hR_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fddeff15c70>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:14:43",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20251031105948if_/https://pbs.twimg.com/profile_images/1492330393755860992/dZXHe2hR_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/1693455888768745472/P3GUay9S_normal.jpg": {
       "status": "done",
@@ -41841,9 +41841,9 @@
       "referenced_by": [
         "20251109060639_twitter_com_wuyuandev_status_1987401427241832883.json"
       ],
-      "last_updated": "2026-10-14T18:39:26",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20251109060639if_/https://pbs.twimg.com/profile_images/1923043742753177600/SfI2TToV_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fddf00cfa70>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:14:45",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20251109060639if_/https://pbs.twimg.com/profile_images/1923043742753177600/SfI2TToV_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/1102406352108806144/OzsE73G0_normal.png": {
       "status": "done",
@@ -41889,9 +41889,9 @@
         "20251220094220_twitter_com_wuyuandev_status_2002313611998593026.json",
         "20251220095601_twitter_com_wuyuandev_status_2002317055027261487.json"
       ],
-      "last_updated": "2026-10-14T18:39:29",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20251220095601if_/https://pbs.twimg.com/profile_images/1998063258050478080/ZKmPNxWu_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fddf004fd70>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:14:47",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20251220095601if_/https://pbs.twimg.com/profile_images/1998063258050478080/ZKmPNxWu_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/1998731259082846208/hLjeArGd_normal.jpg": {
       "status": "done",
@@ -42024,9 +42024,9 @@
       "referenced_by": [
         "20260202111020_twitter_com_wuyuandev_status_2018280823464841504.json"
       ],
-      "last_updated": "2026-10-14T18:39:32",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260202111020if_/https://pbs.twimg.com/profile_images/2014746704545783808/r1rl5wYp_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fddf004d370>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:14:49",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260202111020if_/https://pbs.twimg.com/profile_images/2014746704545783808/r1rl5wYp_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/1701586146395127808/nXiZPlAl_normal.png": {
       "status": "done",
@@ -42213,9 +42213,9 @@
         "20260219072937_twitter_com_wuyuandev_status_2024385870644858964.json",
         "20260403225409_twitter_com_wuyuandev_status_2040201215334838597.json"
       ],
-      "last_updated": "2026-10-14T18:39:35",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260403225409if_/https://pbs.twimg.com/profile_images/2023077623254089728/GxUCLeYD_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fddf00bfe90>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:14:52",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260403225409if_/https://pbs.twimg.com/profile_images/2023077623254089728/GxUCLeYD_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/2004245780102615040/pktU--jz_normal.jpg": {
       "status": "done",
@@ -42982,9 +42982,9 @@
         "20260220030236_twitter_com_wuyuandev_status_2024681061817733158.json",
         "20260308004410_twitter_com_wuyuandev_status_2030444431095234847.json"
       ],
-      "last_updated": "2026-10-14T18:39:38",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260308004410if_/https://pbs.twimg.com/profile_images/2023075572533121025/bEp-7N8J_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fddf004fa10>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:14:54",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260308004410if_/https://pbs.twimg.com/profile_images/2023075572533121025/bEp-7N8J_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/2004323467546841088/arnUFBzl_normal.jpg": {
       "status": "done",
@@ -43005,9 +43005,9 @@
       "referenced_by": [
         "20260220051809_twitter_com_wuyuandev_status_2024715173723041800.json"
       ],
-      "last_updated": "2026-10-14T18:39:41",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260220051809if_/https://pbs.twimg.com/profile_images/2024605164615729152/oQ1N2aCB_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fddf00bfe30>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:14:56",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260220051809if_/https://pbs.twimg.com/profile_images/2024605164615729152/oQ1N2aCB_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/1972168698518818817/JF7bY-i-_normal.jpg": {
       "status": "done",
@@ -43034,9 +43034,9 @@
       "referenced_by": [
         "20260220123447_twitter_com_wuyuandev_status_2024825055755305139.json"
       ],
-      "last_updated": "2026-10-14T18:39:44",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260220123447if_/https://pbs.twimg.com/profile_images/1991954477931245568/aYlWGYxB_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fddeff3a870>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:14:58",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260220123447if_/https://pbs.twimg.com/profile_images/1991954477931245568/aYlWGYxB_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/2024876346745442304/Qs-W4T6r_normal.jpg": {
       "status": "done",
@@ -43174,9 +43174,9 @@
       "referenced_by": [
         "20260222010605_twitter_com_wuyuandev_status_2025376515765272806.json"
       ],
-      "last_updated": "2026-10-14T18:39:48",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260222010605if_/https://pbs.twimg.com/profile_images/1953881994003378176/d01pZiDL_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fddeff3a300>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:15:00",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260222010605if_/https://pbs.twimg.com/profile_images/1953881994003378176/d01pZiDL_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/2011315765878898688/_EZGaB5W_normal.jpg": {
       "status": "done",
@@ -43213,9 +43213,9 @@
       "referenced_by": [
         "20260222052748_twitter_com_wuyuandev_status_2025442378174398843.json"
       ],
-      "last_updated": "2026-10-14T18:39:50",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260222052748if_/https://pbs.twimg.com/profile_images/2011003169300697088/tOG-ysnA_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fddf004de80>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:15:03",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260222052748if_/https://pbs.twimg.com/profile_images/2011003169300697088/tOG-ysnA_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/1607927568803725312/vR13QzPr_normal.jpg": {
       "status": "done",
@@ -43261,9 +43261,9 @@
       "referenced_by": [
         "20260222112114_twitter_com_wuyuandev_status_2025531321163149551.json"
       ],
-      "last_updated": "2026-10-14T18:39:53",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260222112114if_/https://pbs.twimg.com/profile_images/2024185964596514820/twEZP8Tf_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fddeff3bbf0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:15:05",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260222112114if_/https://pbs.twimg.com/profile_images/2024185964596514820/twEZP8Tf_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/1998174458197245952/_6TPH7JC_normal.jpg": {
       "status": "done",
@@ -43324,9 +43324,9 @@
       "referenced_by": [
         "20260223094927_twitter_com_wuyuandev_status_2025870614326886880.json"
       ],
-      "last_updated": "2026-10-14T18:39:56",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260223094927if_/https://pbs.twimg.com/profile_images/1979788060905582592/pgrgS5Ep_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fddf00bd160>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:15:07",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260223094927if_/https://pbs.twimg.com/profile_images/1979788060905582592/pgrgS5Ep_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/1685987929024512000/BWtRHpOn_normal.jpg": {
       "status": "done",
@@ -43449,9 +43449,9 @@
       "referenced_by": [
         "20260224091417_twitter_com_wuyuandev_status_2026224150466166811.json"
       ],
-      "last_updated": "2026-10-14T18:39:59",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260224091417if_/https://pbs.twimg.com/profile_images/1932854119213277184/yk6ue0tz_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fddeff3af90>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:15:09",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260224091417if_/https://pbs.twimg.com/profile_images/1932854119213277184/yk6ue0tz_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/2003664682989522944/wMmqYGn__normal.jpg": {
       "status": "done",
@@ -43474,9 +43474,9 @@
       "referenced_by": [
         "20260225070103_twitter_com_wuyuandev_status_2026553006985204038.json"
       ],
-      "last_updated": "2026-10-14T18:40:03",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260225070103if_/https://pbs.twimg.com/profile_images/2019020107985620992/ssr2cUEK_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fddf004d490>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:15:11",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260225070103if_/https://pbs.twimg.com/profile_images/2019020107985620992/ssr2cUEK_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/1973424771590410240/2BBwS0ug_normal.jpg": {
       "status": "done",
@@ -43526,9 +43526,9 @@
       "referenced_by": [
         "20260226043816_twitter_com_wuyuandev_status_2026879463057711506.json"
       ],
-      "last_updated": "2026-10-14T18:40:06",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260226043816if_/https://pbs.twimg.com/profile_images/2025068345356419072/LGtuGP03_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fddf004e7b0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:15:13",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260226043816if_/https://pbs.twimg.com/profile_images/2025068345356419072/LGtuGP03_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/2000078965458014209/yImgtI0e_normal.jpg": {
       "status": "done",
@@ -43545,9 +43545,9 @@
         "20260227084256_twitter_com_wuyuandev_status_2027303423163732367.json",
         "20260227084620_twitter_com_wuyuandev_status_2027304281490215115.json"
       ],
-      "last_updated": "2026-10-14T18:40:09",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260227084620if_/https://pbs.twimg.com/profile_images/2027047460930023425/YHzQxhYF_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fddeff39460>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:15:15",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260227084620if_/https://pbs.twimg.com/profile_images/2027047460930023425/YHzQxhYF_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/1748977294448955392/yYvT5hTU_normal.jpg": {
       "status": "done",
@@ -43571,9 +43571,9 @@
       "referenced_by": [
         "20260227094824_twitter_com_wuyuandev_status_2027319900679921857.json"
       ],
-      "last_updated": "2026-10-14T18:40:12",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260227094824if_/https://pbs.twimg.com/profile_images/1991170762942959616/ah16Lmjv_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fddf004cb60>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:15:18",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260227094824if_/https://pbs.twimg.com/profile_images/1991170762942959616/ah16Lmjv_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/2020950332801785857/WwJ3oHpC_normal.png": {
       "status": "done",
@@ -43637,9 +43637,9 @@
         "20260301000119_twitter_com_wuyuandev_status_2027896930156875854.json",
         "20260301022811_twitter_com_wuyuandev_status_2027933891160641592.json"
       ],
-      "last_updated": "2026-10-14T18:40:15",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260301022811if_/https://pbs.twimg.com/profile_images/2021832109191725058/dy84pDM5_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fddeff3af30>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:15:20",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260301022811if_/https://pbs.twimg.com/profile_images/2021832109191725058/dy84pDM5_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/2009572352519213057/8DgrF8uc_normal.jpg": {
       "status": "done",
@@ -43717,9 +43717,9 @@
       "referenced_by": [
         "20260302232438_twitter_com_wuyuandev_status_2028612475533619493.json"
       ],
-      "last_updated": "2026-10-14T18:40:18",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260302232438if_/https://pbs.twimg.com/profile_images/2012345874899513344/DajrQh8E_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fddf00bd820>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:15:22",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260302232438if_/https://pbs.twimg.com/profile_images/2012345874899513344/DajrQh8E_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/2028373556783153152/usYeYRCS_normal.jpg": {
       "status": "done",
@@ -43763,9 +43763,9 @@
         "20260308002243_twitter_com_wuyuandev_status_2030439029750329439.json",
         "20260308003808_twitter_com_wuyuandev_status_2030442912962806013.json"
       ],
-      "last_updated": "2026-10-14T18:40:21",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260308003808if_/https://pbs.twimg.com/profile_images/2027054709568409600/F6JypHaZ_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fddeff16690>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:15:24",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260308003808if_/https://pbs.twimg.com/profile_images/2027054709568409600/F6JypHaZ_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/2025544194094489600/fqjmK1vS_normal.jpg": {
       "status": "done",
@@ -43856,9 +43856,9 @@
         "20260304032450_twitter_com_wuyuandev_status_2029035309472858602.json",
         "20260304032503_twitter_com_wuyuandev_status_2029035366737719332.json"
       ],
-      "last_updated": "2026-10-14T18:40:24",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260304032503if_/https://pbs.twimg.com/profile_images/2028166219090808832/4BHc9hSq_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fddf00be660>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:15:26",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260304032503if_/https://pbs.twimg.com/profile_images/2028166219090808832/4BHc9hSq_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/2023455572448690176/c4ftqvFG_normal.jpg": {
       "status": "done",
@@ -43874,18 +43874,18 @@
       "referenced_by": [
         "20260304043148_twitter_com_wuyuandev_status_2029052164170235963.json"
       ],
-      "last_updated": "2026-10-14T18:40:27",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260304043148if_/https://pbs.twimg.com/profile_images/2028991304856944641/ZcWtwibI_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fddf004d6d0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:15:29",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260304043148if_/https://pbs.twimg.com/profile_images/2028991304856944641/ZcWtwibI_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/2027163854027808768/aHituPXD_normal.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260304043456_twitter_com_wuyuandev_status_2029052952397373519.json"
       ],
-      "last_updated": "2026-10-14T18:40:30",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260304043456if_/https://pbs.twimg.com/profile_images/2027163854027808768/aHituPXD_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fddeff140e0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:15:31",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260304043456if_/https://pbs.twimg.com/profile_images/2027163854027808768/aHituPXD_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/1973792191043809284/lzew5Epz_normal.jpg": {
       "status": "done",
@@ -43901,9 +43901,9 @@
       "referenced_by": [
         "20260306234530_twitter_com_wuyuandev_status_2030067277228580951.json"
       ],
-      "last_updated": "2026-10-14T18:40:33",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260306234530if_/https://pbs.twimg.com/profile_images/2021798219571970048/7xc8W5-H_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fddeff3b1d0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:15:33",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260306234530if_/https://pbs.twimg.com/profile_images/2021798219571970048/7xc8W5-H_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/2020946303996526592/cxgDpgDI_normal.jpg": {
       "status": "failed_all",
@@ -43936,9 +43936,9 @@
       "referenced_by": [
         "20260307061214_twitter_com_wuyuandev_status_2030164601900519726.json"
       ],
-      "last_updated": "2026-10-14T18:40:36",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260307061214if_/https://pbs.twimg.com/profile_images/1559220588614647808/afZwwvtl_normal.png (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fddeff5b5c0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:15:35",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260307061214if_/https://pbs.twimg.com/profile_images/1559220588614647808/afZwwvtl_normal.png (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/1909611667484209152/qjktp1SL_normal.jpg": {
       "status": "done",
@@ -44229,9 +44229,9 @@
       "referenced_by": [
         "20260322070408_twitter_com_wuyuandev_status_2035613482201305134.json"
       ],
-      "last_updated": "2026-10-14T18:40:40",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260322070408if_/https://pbs.twimg.com/profile_images/2029193748002029573/kD-b7jAy_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fddeff5a300>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:15:37",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260322070408if_/https://pbs.twimg.com/profile_images/2029193748002029573/kD-b7jAy_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/1776753869571399680/nqm8DMRZ_normal.jpg": {
       "status": "done",
@@ -44954,9 +44954,9 @@
       "referenced_by": [
         "20260418100242_twitter_com_wuyuandev_status_2045442890411954186.json"
       ],
-      "last_updated": "2026-10-14T18:40:42",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260418100242if_/https://pbs.twimg.com/profile_images/2035752291907883008/IGwfrJ9V_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fddf00bd310>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:15:39",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260418100242if_/https://pbs.twimg.com/profile_images/2035752291907883008/IGwfrJ9V_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/1890029372645720064/E4FVs5WU_normal.jpg": {
       "status": "done",
@@ -45020,9 +45020,9 @@
         "20260418122039_twitter_com_wuyuandev_status_2045477607010169125.json",
         "20260421141820_twitter_com_wuyuandev_status_2046594385698250864.json"
       ],
-      "last_updated": "2026-10-14T18:40:45",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260421141820if_/https://pbs.twimg.com/profile_images/2045004879303958528/xNxtLn0S_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fddeff5a330>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:15:41",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260421141820if_/https://pbs.twimg.com/profile_images/2045004879303958528/xNxtLn0S_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/2042976983618048000/7nEs2W8S_normal.jpg": {
       "status": "done",
@@ -45038,18 +45038,18 @@
       "referenced_by": [
         "20260418230050_twitter_com_wuyuandev_status_2045638716182741055.json"
       ],
-      "last_updated": "2026-10-14T18:40:48",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260418230050if_/https://pbs.twimg.com/profile_images/2041391782861434882/pkljq0Fd_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fddeff58170>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:15:44",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260418230050if_/https://pbs.twimg.com/profile_images/2041391782861434882/pkljq0Fd_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/2030936654362574848/FK-6BgA6_normal.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260419024016_twitter_com_wuyuandev_status_2045693935981580745.json"
       ],
-      "last_updated": "2026-10-14T18:40:52",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260419024016if_/https://pbs.twimg.com/profile_images/2030936654362574848/FK-6BgA6_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fddeff17710>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:15:46",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260419024016if_/https://pbs.twimg.com/profile_images/2030936654362574848/FK-6BgA6_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/2045274685164949504/jv-Rj4Eo_normal.jpg": {
       "status": "done",
@@ -45296,9 +45296,9 @@
       "referenced_by": [
         "20260423141111_twitter_com_wuyuandev_status_2047317364853903432.json"
       ],
-      "last_updated": "2026-10-14T18:40:56",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260423141111im_/https://pbs.twimg.com/profile_images/2045697198890119168/n-jopRK7_normal.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fddf00bd700>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:15:48",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260423141111if_/https://pbs.twimg.com/profile_images/2045697198890119168/n-jopRK7_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/2043382351338627072/dvyKaqRZ_normal.jpg": {
       "status": "done",
@@ -45375,9 +45375,9 @@
       "referenced_by": [
         "20260424132521_twitter_com_wuyuandev_status_2047668216940622078.json"
       ],
-      "last_updated": "2026-10-14T18:41:00",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260424132521im_/https://pbs.twimg.com/profile_images/1434930648926482438/iJ1RzVOU_400x400.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fddeff3b710>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:15:50",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260424132521if_/https://pbs.twimg.com/profile_images/1434930648926482438/iJ1RzVOU_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/2009305364769226752/HfQmpg8T_normal.jpg": {
       "status": "done",
@@ -45439,9 +45439,9 @@
       "referenced_by": [
         "20260424215925_twitter_com_wuyuandev_status_2047797587345015279.json"
       ],
-      "last_updated": "2026-10-14T18:41:04",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260424215925im_/https://pbs.twimg.com/profile_images/2046174460609503232/mDQ1pUpH_400x400.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fddeff5b890>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:15:52",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260424215925if_/https://pbs.twimg.com/profile_images/2046174460609503232/mDQ1pUpH_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/1995378770031874048/yzOdWcjW_normal.jpg": {
       "status": "done",
@@ -45861,9 +45861,9 @@
       "referenced_by": [
         "20260430223542_twitter_com_wuyuandev_status_2049981043030056987.json"
       ],
-      "last_updated": "2026-10-14T18:41:08",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260430223542im_/https://pbs.twimg.com/profile_images/2029891487677468672/_RfnoaLe_400x400.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fddeff3ae70>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:15:54",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260430223542if_/https://pbs.twimg.com/profile_images/2029891487677468672/_RfnoaLe_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/1927665929279967232/LYNDsqkz_normal.jpg": {
       "status": "done",
@@ -46162,9 +46162,9 @@
       "referenced_by": [
         "20260504111822_twitter_com_wuyuandev_status_2051260137818787905.json"
       ],
-      "last_updated": "2026-10-14T18:41:12",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260504111822im_/https://pbs.twimg.com/profile_images/2043188404326899712/zqXCx5jU_400x400.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fddeff17c20>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:15:56",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260504111822if_/https://pbs.twimg.com/profile_images/2043188404326899712/zqXCx5jU_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/2042459177029943300/pXQSA0qX_normal.jpg": {
       "status": "done",
@@ -46207,9 +46207,9 @@
       "referenced_by": [
         "20260504124451_twitter_com_wuyuandev_status_2051281902213222444.json"
       ],
-      "last_updated": "2026-10-14T18:41:17",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260504124451im_/https://pbs.twimg.com/profile_images/2046319178005856256/-IFEFOcl_400x400.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fddf00bf980>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:15:59",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260504124451if_/https://pbs.twimg.com/profile_images/2046319178005856256/-IFEFOcl_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/2028863680889372672/zT5FAaR9_normal.png": {
       "status": "done",
@@ -46260,9 +46260,9 @@
       "referenced_by": [
         "20260505044356_twitter_com_wuyuandev_status_2051523263164227936.json"
       ],
-      "last_updated": "2026-10-14T18:41:21",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260505044356im_/https://pbs.twimg.com/profile_images/2047345595497738240/v4nAldhV_400x400.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fddf004d940>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:16:01",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260505044356if_/https://pbs.twimg.com/profile_images/2047345595497738240/v4nAldhV_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/2051549621848100865/-AtwC2oR_normal.jpg": {
       "status": "done",
@@ -47557,9 +47557,9 @@
       "referenced_by": [
         "20260510101644_twitter_com_wuyuandev_status_2053418955596050739.json"
       ],
-      "last_updated": "2026-10-14T18:41:24",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260510101644im_/https://pbs.twimg.com/profile_images/2052427514560073734/hukZtxSk_400x400.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fddeff5ab40>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:16:03",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260510101644if_/https://pbs.twimg.com/profile_images/2052427514560073734/hukZtxSk_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/2041239223823695872/oskidzdg_normal.jpg": {
       "status": "failed_all",
@@ -47675,18 +47675,18 @@
       "referenced_by": [
         "20260512141905_twitter_com_wuyuandev_status_2054204723033727424.json"
       ],
-      "last_updated": "2026-10-14T18:41:29",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260512141905im_/https://pbs.twimg.com/profile_images/2050091048173797376/MGdRckoY_400x400.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fddeff16ab0>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:16:05",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260512141905if_/https://pbs.twimg.com/profile_images/2050091048173797376/MGdRckoY_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/2053156706990129152/QaDbGUY2_normal.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260512222257_twitter_com_wuyuandev_status_2054326490615919057.json"
       ],
-      "last_updated": "2026-10-14T18:41:33",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260512222257im_/https://pbs.twimg.com/profile_images/2053156706990129152/QaDbGUY2_400x400.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fddeff3b230>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:16:07",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260512222257if_/https://pbs.twimg.com/profile_images/2053156706990129152/QaDbGUY2_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/2054323238222893056/07lhgw6a_normal.jpg": {
       "status": "done",
@@ -47795,9 +47795,9 @@
       "referenced_by": [
         "20260513224729_twitter_com_wuyuandev_status_2054695050886648187.json"
       ],
-      "last_updated": "2026-10-14T18:41:37",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260513224729im_/https://pbs.twimg.com/profile_images/2054208872655585280/unABZ_tG_400x400.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fddeff58b60>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:16:09",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260513224729if_/https://pbs.twimg.com/profile_images/2054208872655585280/unABZ_tG_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/2053668091486445568/2Q--XKwu_normal.jpg": {
       "status": "done",
@@ -48311,9 +48311,9 @@
       "referenced_by": [
         "20260517222326_twitter_com_wuyuandev_status_2056138551759372660.json"
       ],
-      "last_updated": "2026-10-14T18:41:41",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260517222326im_/https://pbs.twimg.com/profile_images/2052513874608640000/LuwF-vXB_400x400.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fddf004ecf0>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 38
+      "last_updated": "2026-12-14T04:16:12",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260517222326if_/https://pbs.twimg.com/profile_images/2052513874608640000/LuwF-vXB_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 40
     },
     "https://pbs.twimg.com/profile_images/1945312981853593600/U6lGRzxx_normal.jpg": {
       "status": "done",
@@ -49627,9 +49627,9 @@
       "referenced_by": [
         "20260529230409_twitter_com_wuyuandev_status_2060497454467031171.json"
       ],
-      "last_updated": "2026-10-14T18:41:45",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260529230409im_/https://pbs.twimg.com/profile_images/2017642106198568960/tPRw-O5-_400x400.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fddeff591f0>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 30
+      "last_updated": "2026-12-14T04:16:14",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260529230409if_/https://pbs.twimg.com/profile_images/2017642106198568960/tPRw-O5-_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 32
     },
     "https://pbs.twimg.com/profile_images/2020892688674103296/MTlilAxM_normal.jpg": {
       "status": "done",
@@ -56362,9 +56362,9 @@
       "referenced_by": [
         "20260625141455_twitter_com_wuyuandev_status_2070148739952710043.json"
       ],
-      "last_updated": "2026-10-14T18:41:49",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260625141455im_/https://pbs.twimg.com/profile_images/2066060110699614208/hDh9V8J2_400x400.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fddeff16840>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 18
+      "last_updated": "2026-12-14T04:16:16",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260625141455if_/https://pbs.twimg.com/profile_images/2066060110699614208/hDh9V8J2_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 20
     },
     "https://pbs.twimg.com/profile_images/1994109605375270912/d5EJyUVx_normal.jpg": {
       "status": "done",
@@ -56809,9 +56809,9 @@
       "referenced_by": [
         "20260704030422_twitter_com_wuyuandev_status_2073241481905913872.json"
       ],
-      "last_updated": "2026-10-14T18:41:53",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260704030422im_/https://pbs.twimg.com/profile_images/2068919439190548480/byTqITTu_400x400.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fddeff14e60>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 14
+      "last_updated": "2026-12-14T04:16:18",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260704030422if_/https://pbs.twimg.com/profile_images/2068919439190548480/byTqITTu_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 16
     },
     "https://pbs.twimg.com/profile_images/1888247810040152064/mwSBtOtn_normal.jpg": {
       "status": "done",
@@ -58040,9 +58040,9 @@
       "referenced_by": [
         "20260717230903_twitter_com_wuyuandev_status_2078255690783789487.json"
       ],
-      "last_updated": "2026-10-14T18:41:57",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260717230903im_/https://pbs.twimg.com/profile_images/1605155146920755201/j_sMeiJa_400x400.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fddeff596d0>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 6
+      "last_updated": "2026-12-14T04:16:20",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260717230903if_/https://pbs.twimg.com/profile_images/1605155146920755201/j_sMeiJa_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/profile_images/308105508/9792844_16248232_normal.jpg": {
       "status": "done",
@@ -59780,9 +59780,9 @@
       "referenced_by": [
         "20260802124946_twitter_com_wuyuandev_status_2083898049861210398.json"
       ],
-      "last_updated": "2026-10-14T18:42:00",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260802124946im_/https://pbs.twimg.com/profile_images/2081498681518555136/U54umTCL_400x400.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fddf004ea80>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 6
+      "last_updated": "2026-12-14T04:16:22",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260802124946if_/https://pbs.twimg.com/profile_images/2081498681518555136/U54umTCL_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/profile_images/1447027761801940994/1WgPV83O_normal.jpg": {
       "status": "done",
@@ -59856,9 +59856,9 @@
       "referenced_by": [
         "20260803021447_twitter_com_wuyuandev_status_2084100637156122745.json"
       ],
-      "last_updated": "2026-10-14T18:42:05",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260803021447im_/https://pbs.twimg.com/profile_images/2083198843852832768/83vM7VDF_400x400.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fddeff5ba40>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 6
+      "last_updated": "2026-12-14T04:16:24",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260803021447if_/https://pbs.twimg.com/profile_images/2083198843852832768/83vM7VDF_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/profile_images/2039022077857124352/L7EpIiFT_normal.jpg": {
       "status": "done",
@@ -60210,9 +60210,9 @@
       "referenced_by": [
         "20260805151947_twitter_com_wuyuandev_status_2085022965671100514.json"
       ],
-      "last_updated": "2026-10-14T18:42:09",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260805151947im_/https://pbs.twimg.com/profile_images/2045176502011215874/0g5_a0M__400x400.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fddeff15730>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 6
+      "last_updated": "2026-12-14T04:16:26",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260805151947if_/https://pbs.twimg.com/profile_images/2045176502011215874/0g5_a0M__normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/profile_images/2085028285134864384/pg8rixLW_normal.jpg": {
       "status": "done",
@@ -60271,9 +60271,9 @@
         "20260812044201_twitter_com_wuyuandev_status_2087399182974005458.json",
         "20260814232752_twitter_com_wuyuandev_status_2088407284921794986.json"
       ],
-      "last_updated": "2026-10-14T18:42:13",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260814232752im_/https://pbs.twimg.com/profile_images/2012779811106664448/KbL1SNNm_400x400.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fddeff3be00>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 6
+      "last_updated": "2026-12-14T04:16:30",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260814232752im_/https://pbs.twimg.com/profile_images/2012779811106664448/KbL1SNNm_400x400.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x7f928fe35590>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/profile_images/2075256929740640256/JuchNapY_normal.jpg": {
       "status": "done",
@@ -60365,9 +60365,9 @@
       "referenced_by": [
         "20260807031107_twitter_com_wuyuandev_status_2085564366016184691.json"
       ],
-      "last_updated": "2026-10-14T18:42:17",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260807031107im_/https://pbs.twimg.com/profile_images/1911997381630910464/LO4D0Ufq_400x400.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fddeff58620>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 6
+      "last_updated": "2026-12-14T04:16:34",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260807031107im_/https://pbs.twimg.com/profile_images/1911997381630910464/LO4D0Ufq_400x400.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x7f928fe35810>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/profile_images/2063330723231358977/XXYSSGeB_normal.jpg": {
       "status": "done",
@@ -60409,9 +60409,9 @@
       "referenced_by": [
         "20260809025805_twitter_com_wuyuandev_status_2086285861096993228.json"
       ],
-      "last_updated": "2026-10-14T18:42:21",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260809025805im_/https://pbs.twimg.com/profile_images/2085557074742886400/Gwc21BVS_400x400.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fddf004e2d0>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 6
+      "last_updated": "2026-12-14T04:16:37",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260809025805im_/https://pbs.twimg.com/profile_images/2085557074742886400/Gwc21BVS_400x400.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x7f928fe36210>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/profile_images/2084628127964377088/Bms90rmR_normal.png": {
       "status": "done",
@@ -60607,9 +60607,9 @@
       "referenced_by": [
         "20260812044642_twitter_com_wuyuandev_status_2087400361456021582.json"
       ],
-      "last_updated": "2026-10-14T18:42:25",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260812044642im_/https://pbs.twimg.com/profile_images/2080509254012907521/dKV3LIpC_400x400.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fddeff58710>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 6
+      "last_updated": "2026-12-14T04:16:40",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260812044642im_/https://pbs.twimg.com/profile_images/2080509254012907521/dKV3LIpC_400x400.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x7f928fe36490>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/profile_images/1834490209742061569/8UCx86xu_normal.jpg": {
       "status": "done",
@@ -60623,9 +60623,9 @@
       "referenced_by": [
         "20260812044642_twitter_com_wuyuandev_status_2087400361456021582.json"
       ],
-      "last_updated": "2026-10-14T18:42:29",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260812044642im_/https://pbs.twimg.com/profile_images/2086677036140310528/I9La15Q9_400x400.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fddf004e1e0>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 6
+      "last_updated": "2026-12-14T04:16:44",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260812044642im_/https://pbs.twimg.com/profile_images/2086677036140310528/I9La15Q9_400x400.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x7f928fe36ad0>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/profile_images/2084611675806949376/9E9BJKam_normal.jpg": {
       "status": "done",
@@ -60722,18 +60722,18 @@
       "referenced_by": [
         "20260812090406_twitter_com_wuyuandev_status_2087465138085642288.json"
       ],
-      "last_updated": "2026-10-14T18:42:33",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260812090406im_/https://pbs.twimg.com/profile_images/2079224156558934016/QEtYTKei_400x400.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fddf004e5a0>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 6
+      "last_updated": "2026-12-14T04:16:47",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260812090406im_/https://pbs.twimg.com/profile_images/2079224156558934016/QEtYTKei_400x400.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x7f928fe374d0>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/profile_images/2075128467780505600/9xrT3yu2_normal.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260812090431_twitter_com_wuyuandev_status_2087465239818260980.json"
       ],
-      "last_updated": "2026-10-14T18:42:37",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260812090431im_/https://pbs.twimg.com/profile_images/2075128467780505600/9xrT3yu2_400x400.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fddeff39790>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 6
+      "last_updated": "2026-12-14T04:16:50",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260812090431im_/https://pbs.twimg.com/profile_images/2075128467780505600/9xrT3yu2_400x400.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x7f928fe37750>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/profile_images/2066716754622173184/mlx9B5Nf_normal.jpg": {
       "status": "done",
@@ -60800,9 +60800,9 @@
       "referenced_by": [
         "20260813131448_twitter_com_wuyuandev_status_2087890615002656944.json"
       ],
-      "last_updated": "2026-10-14T18:42:45",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260813131448if_/https://pbs.twimg.com/profile_images/2049769708690563072/sN-HGcQ8_normal.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fddf00bedb0>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 6
+      "last_updated": "2026-12-14T04:16:53",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260813131448im_/https://pbs.twimg.com/profile_images/2049769708690563072/sN-HGcQ8_400x400.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x7f928fed0190>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/profile_images/1976650947766923264/YzYh7QJh_normal.jpg": {
       "status": "done",
@@ -61735,9 +61735,9 @@
         "20260901135922_twitter_com_wuyuandev_status_2094787199120363598.json",
         "20260902162901_twitter_com_wuyuandev_status_2095187250598535178.json"
       ],
-      "last_updated": "2026-10-14T18:42:49",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260902162901im_/https://pbs.twimg.com/profile_images/2093952578551959552/Eh2f0V6i_400x400.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fddf004c470>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 4
+      "last_updated": "2026-12-14T04:16:57",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260902162901im_/https://pbs.twimg.com/profile_images/2093952578551959552/Eh2f0V6i_400x400.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x7f928fed0690>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 6
     },
     "https://pbs.twimg.com/profile_images/1911479557292544000/YuRrfg2d_normal.jpg": {
       "status": "done",
@@ -62372,9 +62372,9 @@
       "referenced_by": [
         "20260916081215_twitter_com_wuyuandev_status_2100135662821540185.json"
       ],
-      "last_updated": "2026-10-14T18:43:00",
-      "last_reason": "ReadTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Read timed out. (read timeout=3)",
-      "miss_count": 4
+      "last_updated": "2026-12-14T04:17:00",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260916081215im_/https://pbs.twimg.com/profile_images/2098818713583820800/th5xmtHX_400x400.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x7f928fed0cd0>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 6
     },
     "https://pbs.twimg.com/profile_images/2099321930470109184/P22fSNTb_normal.jpg": {
       "status": "done",
@@ -63110,16 +63110,18 @@
       "last_updated": "2026-10-14T18:38:50"
     },
     "https://pbs.twimg.com/profile_images/2102015160479277056/VGAVDMUB_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20260922225135_twitter_com_wuyuandev_status_2102531281481605503.json"
-      ]
+      ],
+      "last_updated": "2026-12-14T04:14:19"
     },
     "https://pbs.twimg.com/profile_images/1937076671959412736/Wv66GtkF_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20260924125326_twitter_com_wuyuandev_status_2103105528989913274.json"
-      ]
+      ],
+      "last_updated": "2026-12-14T04:14:19"
     }
   },
   "media": {
@@ -130295,7 +130297,7 @@
       "last_updated": "2026-10-14T18:38:50"
     },
     "20260922225135_twitter_com_wuyuandev_status_2102531281481605503.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -130304,10 +130306,10 @@
           "https://pbs.twimg.com/profile_images/2102015160479277056/VGAVDMUB_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-14T04:13:14"
+      "last_updated": "2026-12-14T04:14:19"
     },
     "20260924125326_twitter_com_wuyuandev_status_2103105528989913274.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -130316,7 +130318,7 @@
           "https://pbs.twimg.com/profile_images/1937076671959412736/Wv66GtkF_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-14T04:13:14"
+      "last_updated": "2026-12-14T04:14:20"
     }
   }
 }
